@@ -1,5 +1,6 @@
 Exploit links:
 
+https://null-byte.wonderhowto.com/how-to/exploit-development-everything-you-need-know-0167801/
 https://www.corelan.be/index.php/articles/
 
 Fuzzing:
